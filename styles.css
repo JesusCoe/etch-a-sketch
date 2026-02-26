@@ -1,5 +1,42 @@
 .board{
+    display: grid;
+    
     width: 500px;
     height: 500px;
-    display: grid;
+}
+
+body{
+    display: flex;
+    font-family: Roboto, Helvetica, sans-serif;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.flex-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.title, .mode{
+    text-align: center;
+}
+
+.title{
+    padding: 24px;
+    font-size: 36px;
+}
+
+@media screen and (max-width: 612px){  
+    .title{
+        text-align: center;
+    }
+    .score{
+        position: absolute;
+        top: 200px;
+        width: 100vw;
+    }
+    .options{
+        width: 100vw;
+    }
 }
