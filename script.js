@@ -19,11 +19,12 @@ function populateBoard(size){
 
 populateBoard(16);
 
-function changeSize(input){
+function changeSize(input){  
     if(input >= 2 && input <= 100){
+        document.querySelector('.error').style.display = 'none';
         populateBoard(input);
     } else {
-        console.log("Invalid size, try another one");
+        document.querySelector('.error').style.display = 'flex';
     }
 }
 
@@ -48,8 +49,8 @@ function resetBoard(){
 }
 
 document.querySelector('body').addEventListener('click', (e) =>{
-    click = !click;
     if(e.target.tagName != 'BUTTON'){
+        click = !click;
         if(click){
             document.querySelector('.mode').textContent = "Mode: Coloring";
         } else{
